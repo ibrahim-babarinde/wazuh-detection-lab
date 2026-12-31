@@ -22,10 +22,10 @@ For each technique:
 
 | # | Technique | MITRE ID | Detected by default? | Notes |
 |---|---|---|---|---|
-| 1 | Clear Linux auth log | T1070.002 | ❌ No | Only a generic "sudo to root" event logged (level 3); no alert on the log file being wiped |
-| 2 | Cron persistence | T1053.003 | ✅ Yes | "Crontab entry changed" fires at level 5 out of the box |
-| 3 | Sudoers backdoor (NOPASSWD rule) | T1548.003 | ❌ No | Same as #1 — only generic sudo logging, nothing specific to the sudoers.d file change |
-| 4 | SSH authorized_keys backdoor | T1098.004 | ❌ No | No sudo involved at all, so there's no log trail; and the file isn't in Wazuh's default File Integrity Monitoring scope |
+| 1 | Clear Linux auth log | T1070.002 |  No | Only a generic "sudo to root" event logged (level 3); no alert on the log file being wiped |
+| 2 | Cron persistence | T1053.003 |  Yes | "Crontab entry changed" fires at level 5 out of the box |
+| 3 | Sudoers backdoor (NOPASSWD rule) | T1548.003 |  No | Same as #1 — only generic sudo logging, nothing specific to the sudoers.d file change |
+| 4 | SSH authorized_keys backdoor | T1098.004 |  No | No sudo involved at all, so there's no log trail; and the file isn't in Wazuh's default File Integrity Monitoring scope |
 
 **2 of 4 techniques went completely undetected by Wazuh's default configuration.**
 
