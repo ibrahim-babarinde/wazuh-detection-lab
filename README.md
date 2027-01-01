@@ -2,7 +2,7 @@
 
 A purple-team lab built on Wazuh SIEM, where I manually simulated real MITRE ATT&CK techniques, measured what Wazuh's default ruleset actually catches, and wrote custom detection rules to close the gaps I found.
 
-Companion project to [BruteGuard](https://github.com/ibrahim-babarinde/bruteguard) (a custom SSH brute-force detector). This project focuses on evaluating and extending an industry-standard SIEM instead of building a detector from scratch.
+Companion project to [BruteGuard](https://github.com/ibrahim-babarinde/bruteguard) (a custom SSH brute-force detector). This project focuses on evaluating and extending an industry-standard SIEM instead of building a detector from scratch
 
 ## Setup
 
